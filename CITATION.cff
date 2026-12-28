@@ -10,8 +10,8 @@ authors:
 repository-code: "https://github.com/berntpopp/open-pacmuci"
 url: "https://berntpopp.github.io/open-pacmuci/"
 license: MIT
-version: "0.9.0"
-date-released: "2026-09-14"
+version: "0.9.1"
+date-released: "2026-12-28"
 keywords:
   - MUC1
   - VNTR
@@ -23,13 +23,13 @@ keywords:
 references:
   - type: article
     authors:
-      - family-names: "Vrbacka"
-        given-names: "A"
-      - family-names: "Pristoupilova"
-        given-names: "A"
+      - family-names: "Vrbacká"
+        given-names: "Alena"
+      - family-names: "Přistoupilová"
+        given-names: "Anna"
       - family-names: "Kidd"
-        given-names: "KO"
-    title: "Long-Read Sequencing of the MUC1 VNTR"
-    journal: "bioRxiv"
-    year: 2025
-    doi: "10.1101/2025.09.06.673538"
+        given-names: "Kendrah O."
+    title: "Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis"
+    journal: "Journal of the American Society of Nephrology"
+    year: 2026
+    doi: "10.1681/ASN.0000001103"

@@ -104,7 +104,7 @@ Each classified repeat receives a confidence score:
 
 - Kirby A, et al. Mutations causing medullary cystic kidney disease type 1 lie in a large VNTR in MUC1 missed by massively parallel sequencing. *Nat Genet.* 2013;45(3):299-303.
 - Wenzel A, et al. Single molecule real time sequencing in ADTKD-MUC1 allows complete assembly of the VNTR and detection of sec7A mutation. *Sci Rep.* 2018;8:4170.
-- Vrbacka A, et al. Long-Read Sequencing of the MUC1 VNTR. *bioRxiv.* 2025. doi:10.1101/2025.09.06.673538.
+- Vrbacká A, et al. Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis. *JASN.* 2026. doi:10.1681/ASN.0000001103 (supersedes bioRxiv doi:10.1101/2025.09.06.673538).
 
 ---
 

@@ -8,21 +8,19 @@ How to cite open-pacmuci in your research publications.
 
 open-pacmuci reconstructs the PacMUCI pipeline. Please cite the original publication:
 
-### Vrbacka et al. 2025
+### Vrbacká et al. 2026
 
 ```bibtex
-@article{vrbacka2025pacmuci,
-  author = {Vrbacka, A. and Pristoupilova, A. and Kidd, K.O. and others},
-  title = {Long-Read Sequencing of the MUC1 VNTR: Genomic Variation,
-           Mutational Landscape, and Its Impact on ADTKD Diagnosis
-           and Progression},
-  journal = {bioRxiv},
-  year = {2025},
-  doi = {10.1101/2025.09.06.673538}
+@article{vrbacka2026pacmuci,
+  author = {Vrback{\'a}, Alena and P{\v{r}}istoupilov{\'a}, Anna and Kidd, Kendrah O. and others},
+  title = {Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis},
+  journal = {Journal of the American Society of Nephrology},
+  year = {2026},
+  doi = {10.1681/ASN.0000001103}
 }
 ```
 
-> Vrbacka A, Pristoupilova A, Kidd KO, et al. Long-Read Sequencing of the MUC1 VNTR: Genomic Variation, Mutational Landscape, and Its Impact on ADTKD Diagnosis and Progression. *bioRxiv.* 2025. doi: [10.1101/2025.09.06.673538](https://doi.org/10.1101/2025.09.06.673538)
+> Vrbacká A, Přistoupilová A, Kidd KO, et al. Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis. *Journal of the American Society of Nephrology (JASN).* 2026. doi: [10.1681/ASN.0000001103](https://doi.org/10.1681/ASN.0000001103) (supersedes bioRxiv preprint [10.1101/2025.09.06.673538](https://doi.org/10.1101/2025.09.06.673538)).
 
 ---
 
@@ -64,7 +62,7 @@ If you use MucOneUp for benchmarking or test data generation:
 
 Use this template when describing open-pacmuci in your methods:
 
-> MUC1 VNTR analysis was performed using open-pacmuci v[VERSION] (Popp, 2026; https://github.com/berntpopp/open-pacmuci), an open-source reconstruction of the PacMUCI pipeline (Vrbacka et al., 2025). PacBio HiFi CCS reads were mapped to a synthetic reference ladder (150 contigs, 1-150 repeat units) using minimap2. Allele lengths were determined using gap-based clustering with indel-valley splitting. Variants were called per allele using Clair3 with the PacBio HiFi model. Consensus sequences were classified into repeat units using the Vrbacka nomenclature with pre-computed mutation template matching.
+> MUC1 VNTR analysis was performed using open-pacmuci v[VERSION] (Popp, 2026; https://github.com/berntpopp/open-pacmuci), an open-source reconstruction of the PacMUCI pipeline (Vrbacká et al., 2026). PacBio HiFi or ONT amplicon reads were mapped to a synthetic reference ladder (150 contigs, 1-150 repeat units) using minimap2. Allele lengths were determined using gap-based clustering with indel-valley splitting. Variants were called per allele using Clair3. Consensus sequences were classified into repeat units using the Vrbacka nomenclature with pre-computed mutation template matching.
 
 ---
 

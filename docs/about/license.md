@@ -42,14 +42,12 @@ open-pacmuci uses several open-source libraries. See individual package licenses
 If you use open-pacmuci in your research, please cite:
 
 ```bibtex
-@article{vrbacka2025pacmuci,
-  author = {Vrbacka, A. and Pristoupilova, A. and Kidd, K.O. and others},
-  title = {Long-Read Sequencing of the MUC1 VNTR: Genomic Variation,
-           Mutational Landscape, and Its Impact on ADTKD Diagnosis
-           and Progression},
-  journal = {bioRxiv},
-  year = {2025},
-  doi = {10.1101/2025.09.06.673538}
+@article{vrbacka2026pacmuci,
+  author = {Vrback{\'a}, Alena and P{\v{r}}istoupilov{\'a}, Anna and Kidd, Kendrah O. and others},
+  title = {Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis},
+  journal = {Journal of the American Society of Nephrology},
+  year = {2026},
+  doi = {10.1681/ASN.0000001103}
 }
 ```
 

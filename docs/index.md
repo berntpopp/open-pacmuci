@@ -1,12 +1,15 @@
 # open-pacmuci
 
-**Open-source MUC1 VNTR analysis pipeline for PacBio HiFi amplicon data**
+**Open-source MUC1 VNTR analysis pipeline for PacBio HiFi and ONT amplicon data**
+
+!!! note "Manuscript reproducibility & successor project"
+    `open-pacmuci` preserves the original PacMUCI reimplementation algorithm evaluated in the [MucOneUp](https://github.com/berntpopp/MucOneUp) manuscript (exact benchmarked state tagged at [`v0.8.0`](https://github.com/berntpopp/open-pacmuci/releases/tag/v0.8.0); algorithm unchanged in `v0.9.x`). For the actively developed successor with redesigned length inference, consensus polishing, and MUC1-fs translation, see **[MucOneSpan](https://github.com/berntpopp/MucOneSpan)**.
 
 ---
 
 ## What is open-pacmuci?
 
-open-pacmuci is an open-source reconstruction of the PacMUCI bioinformatics pipeline (Vrbacka et al. 2025) for analyzing PacBio HiFi long-read sequencing data of the MUC1 VNTR region. The original pipeline source code was never released; this project rebuilds it from the published methods and extends it with several algorithmic improvements including **indel-valley allele splitting**, **mutation template matching**, and **per-repeat confidence scoring**.
+open-pacmuci is an open-source reconstruction of the PacMUCI bioinformatics pipeline (Vrbacká et al. 2026, *JASN*; originally bioRxiv 2025) for analyzing PacBio HiFi and ONT long-read sequencing data of the MUC1 VNTR region. The original pipeline source code was never released; this project rebuilds it from the published methods and extends it with several algorithmic improvements including **indel-valley allele splitting**, **mutation template matching**, and **per-repeat confidence scoring**.
 
 ### Why open-pacmuci?
 
@@ -85,14 +88,12 @@ open-pacmuci run \
 If you use open-pacmuci, please cite:
 
 ```bibtex
-@article{vrbacka2025pacmuci,
-  author = {Vrbacka, A. and Pristoupilova, A. and Kidd, K.O. and others},
-  title = {Long-Read Sequencing of the MUC1 VNTR: Genomic Variation,
-           Mutational Landscape, and Its Impact on ADTKD Diagnosis
-           and Progression},
-  journal = {bioRxiv},
-  year = {2025},
-  doi = {10.1101/2025.09.06.673538}
+@article{vrbacka2026pacmuci,
+  author = {Vrback{\'a}, Alena and P{\v{r}}istoupilov{\'a}, Anna and Kidd, Kendrah O. and others},
+  title = {Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis},
+  journal = {Journal of the American Society of Nephrology},
+  year = {2026},
+  doi = {10.1681/ASN.0000001103}
 }
 ```
 
@@ -100,4 +101,4 @@ See [Citation Guide](about/citation.md)
 
 ---
 
-**Development Status:** Active | **License:** MIT | **Maintained by:** [Bernt Popp](https://github.com/berntpopp)
+**Development Status:** Maintenance (frozen algorithm; active development continues in [MucOneSpan](https://github.com/berntpopp/MucOneSpan)) | **License:** MIT | **Maintained by:** [Bernt Popp](https://github.com/berntpopp)

@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-28
+
+### Fixed
+- Upgrade vulnerable transitive dependencies (`certifi`, `filelock`, `msgpack`, `urllib3`, `virtualenv`) in `uv.lock` and align CI security audit with Python 3.12.
+
+### Changed
+- Preserve `open-pacmuci` as a standalone repository matching the original PacMUCI reimplementation algorithm evaluated in the MucOneUp manuscript (`v0.8.0` exact tag preserved; algorithm unchanged in `v0.9.x`), with documentation pointing to the actively developed successor [MucOneSpan](https://github.com/berntpopp/MucOneSpan).
+- Update Vrbacká et al. citation from the 2025 bioRxiv preprint to the published 2026 *JASN* article (`10.1681/ASN.0000001103`) and sync README/CITATION metadata.
+
 ## [0.9.0] - 2026-09-14
 
 ### Fixed
@@ -149,7 +158,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Project scaffolding with uv, ruff, mypy, pytest, CI
 - Initial pipeline implementation
 
-[Unreleased]: https://github.com/berntpopp/open-pacmuci/compare/v0.9.0...HEAD
+[Unreleased]: https://github.com/berntpopp/open-pacmuci/compare/v0.9.1...HEAD
+[0.9.1]: https://github.com/berntpopp/open-pacmuci/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/berntpopp/open-pacmuci/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/berntpopp/open-pacmuci/compare/v0.6.0...v0.8.0
 [0.6.0]: https://github.com/berntpopp/open-pacmuci/compare/v0.5.0...v0.6.0

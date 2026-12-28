@@ -73,7 +73,7 @@ The mutation catalog is defined in `data/repeats/repeats.json`. To add a new mut
 - Kirby A, et al. Mutations causing medullary cystic kidney disease type 1 lie in a large VNTR in MUC1 missed by massively parallel sequencing. *Nat Genet.* 2013;45(3):299-303.
 - Olinger E, et al. Clinical and genetic spectra of autosomal dominant tubulointerstitial kidney disease due to mutations in MUC1. *Kidney Int.* 2020;98(2):473-487.
 - Saei H, et al. MUC1 VNTR frameshift mutations. *Kidney Int Rep.* 2023.
-- Vrbacka A, et al. Long-Read Sequencing of the MUC1 VNTR. *bioRxiv.* 2025. doi:10.1101/2025.09.06.673538.
+- Vrbacká A, et al. Single-Molecule Real-Time Sequencing for MUC1 VNTR Variation to Improve Autosomal Dominant Tubulointerstitial Kidney Disease Diagnosis. *JASN.* 2026. doi:10.1681/ASN.0000001103 (supersedes bioRxiv doi:10.1101/2025.09.06.673538).
 
 ---
 

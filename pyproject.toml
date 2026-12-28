@@ -73,9 +73,13 @@ cache-keys = [{file = "pyproject.toml"}, {file = "src/open_pacmuci/version.py"},
 # Keep the minimum supported version; Dependabot supplies its own newer uv.
 required-version = ">=0.11.28"
 constraint-dependencies = [
+    "certifi>=2026.10.18",
+    "filelock>=4.3.0; python_version >= '3.11'",
     "idna>=3.15",
-    "urllib3>=2.7.0",
+    "msgpack>=1.2.3",
+    "urllib3>=2.8.0",
     "pymdown-extensions>=11.0.1",
+    "virtualenv>=21.14.10",
 ]
 
 [tool.hatch.version]
